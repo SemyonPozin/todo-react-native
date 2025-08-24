@@ -1,0 +1,16 @@
+export const COLORS = {
+  primary: "#2979FF",  
+  background: "#F9FAFB", 
+  textPrimary: "#1E293B", 
+  textSecondary: "#64748B", 
+  statusInProgressBg: "#FEF3C7", 
+  statusInProgressText: "#92400E", 
+  statusCompletedBg: "#DCFCE7", 
+  statusCompletedText: "#166534", 
+  statusCancelledBg: "#FEE2E2", 
+  statusCancelledText: "#991B1B", 
+  border: "#E2E8F0", 
+  buttonPrimary: "#2979FF", 
+  buttonText: "#FFFFFF", 
+  error: "#EF4444",
+};
